@@ -8,12 +8,12 @@
 5. [パワーマネジメントモジュール](wiki/%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2#5-%E3%83%91%E3%83%AF%E3%83%BC%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB)  
 
 ### [[ソフトウェア]]  
-1. [インストール](wiki/ソフトウェア#1-%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)  
+1. [セットアップ](wiki/ソフトウェア#1-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)  
   1.1 [リポジトリの追加](wiki/ソフトウェア#11-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%AE%E8%BF%BD%E5%8A%A0)  
-  1.2 [パッケージの追加](wiki/ソフトウェア#12-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E3%81%AE%E8%BF%BD%E5%8A%A0)  
+  1.2 [パッケージのインストール](wiki/ソフトウェア#12-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)  
   1.3 [時刻の反映](wiki/ソフトウェア#13-%E6%99%82%E5%88%BB%E3%81%AE%E5%8F%8D%E6%98%A0)  
 2. [パッケージ](wiki/ソフトウェア#2-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8)  
-  2.1 [sleepi-archive-keyring](wiki/ソフトウェア#21-sleepi-archive-keyring)  
-  2.2 [sleepi-firmware](wiki/ソフトウェア#22-sleepi-firmware)  
-  2.3 [sleepi-monitor](wiki/ソフトウェア#23-sleepi-monitor)  
-  2.4 [sleepi-utils](wiki/ソフトウェア#24-sleepi-utils)  
+  2.1 [sleepi2-firmware](wiki/ソフトウェア#21-sleepi2-firmware)  
+  2.2 [sleepi2-monitor](wiki/ソフトウェア#22-sleepi2-monitor)  
+  2.3 [sleepi2-utils](wiki/ソフトウェア#23-sleepi2-utils)  
+  2.4 [python-sleepi](wiki/ソフトウェア#24-python-sleepi)
